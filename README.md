@@ -82,5 +82,5 @@ I'm also a **Discord bot developer** and **UI specialist**.
 ![UI Design](https://img.shields.io/badge/UI%20Design-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ![Ethics](https://img.shields.io/badge/ETHICS-1f2937?style=for-the-badge&logo=scales&logoColor=white)
-</>
+
 
