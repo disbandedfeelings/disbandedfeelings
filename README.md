@@ -141,8 +141,3 @@ I'm also a **Discord bot developer** and **UI specialist**.
 ![picoCTF](https://img.shields.io/badge/picoCTF-2B2B2B?style=flat-square)
 ![OverTheWire](https://img.shields.io/badge/OverTheWire-2B2B2B?style=flat-square)
 
-![Ethics](https://img.shields.io/badge/ETHICS-2B2B2B?style=for-the-badge&logo=scales&logoColor=A8A8A8)
-
-![Authorized Testing Only](https://img.shields.io/badge/Authorized%20Testing-Only-A8A8A8?style=flat-square&labelColor=2B2B2B)
-![Responsible Disclosure](https://img.shields.io/badge/Responsible-Disclosure-A8A8A8?style=flat-square&labelColor=2B2B2B)
-![No Harm](https://img.shields.io/badge/Do-No%20Harm-A8A8A8?style=flat-square&labelColor=2B2B2B)
