@@ -1,11 +1,5 @@
 <h1 align="center"> SKILLS / EXPERIENCE </h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Ethical%20Hacking-A8A8A8?style=for-the-badge&logo=hackthebox&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/Mindset-Break%20it%20to%20Secure%20it-A8A8A8?style=for-the-badge&logo=letsencrypt&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-A8A8A8?style=for-the-badge&logo=readthedocs&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/Scope-Authorized%20Only-A8A8A8?style=for-the-badge&logo=checkmarx&logoColor=A8A8A8&labelColor=2B2B2B" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CVE-Hunter-A8A8A8?style=for-the-badge&logo=hackerone&logoColor=A8A8A8&labelColor=2B2B2B" />
