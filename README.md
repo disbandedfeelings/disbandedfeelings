@@ -1,138 +1,68 @@
 <h1 align="center"> SKILLS / EXPERIENCE </h1>
 
-
 <p align="center">
-  <img src="https://img.shields.io/badge/CVE-Hunter-A8A8A8?style=for-the-badge&logo=hackerone&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/Bug%20Bounty-Hunter-A8A8A8?style=for-the-badge&logo=bugcrowd&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/CTF-Player-A8A8A8?style=for-the-badge&logo=tryhackme&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/Cisco-Networking-A8A8A8?style=for-the-badge&logo=cisco&logoColor=A8A8A8&labelColor=2B2B2B" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Reverse%20Engineering-Ghidra-A8A8A8?style=for-the-badge&logo=gnuprivacyguard&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/MITRE-ATT%26CK-A8A8A8?style=for-the-badge&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/OWASP-Top%2010-A8A8A8?style=for-the-badge&logo=owasp&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/OSINT-Recon-A8A8A8?style=for-the-badge&logo=searxng&logoColor=A8A8A8&labelColor=2B2B2B" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Discord%20Bot-Developer-A8A8A8?style=for-the-badge&logo=discord&logoColor=A8A8A8&labelColor=2B2B2B" />
+  <img src="https://img.shields.io/badge/Full%20Stack-Developer-A8A8A8?style=for-the-badge&logo=stackblitz&logoColor=A8A8A8&labelColor=2B2B2B" />
   <img src="https://img.shields.io/badge/UI-Specialist-A8A8A8?style=for-the-badge&logo=figma&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/Web-Developer-A8A8A8?style=for-the-badge&logo=html5&logoColor=A8A8A8&labelColor=2B2B2B" />
-  <img src="https://img.shields.io/badge/Scripts-Automation-A8A8A8?style=for-the-badge&logo=gnubash&logoColor=A8A8A8&labelColor=2B2B2B" />
 </p>
-
-![About](https://img.shields.io/badge/ABOUT-2B2B2B?style=for-the-badge&logo=gnuprivacyguard&logoColor=A8A8A8)
-
-I'm also a **Discord bot developer** and **UI specialist**.
 
 ![Toolbox](https://img.shields.io/badge/TOOLBOX-2B2B2B?style=for-the-badge&logo=hammer&logoColor=A8A8A8)
 
-**Recon and Scanning**  
-![Nmap](https://img.shields.io/badge/Nmap-2B2B2B?style=flat-square)
-![Masscan](https://img.shields.io/badge/Masscan-2B2B2B?style=flat-square)
-![Nessus](https://img.shields.io/badge/Nessus-2B2B2B?style=flat-square&logo=tenable&logoColor=A8A8A8)
-![Nuclei](https://img.shields.io/badge/Nuclei-2B2B2B?style=flat-square)
-![Nikto](https://img.shields.io/badge/Nikto-2B2B2B?style=flat-square)
-![Gobuster](https://img.shields.io/badge/Gobuster-2B2B2B?style=flat-square)
-![ffuf](https://img.shields.io/badge/ffuf-2B2B2B?style=flat-square)
-![Amass](https://img.shields.io/badge/Amass-2B2B2B?style=flat-square)
-![Subfinder](https://img.shields.io/badge/Subfinder-2B2B2B?style=flat-square)
-![httpx](https://img.shields.io/badge/httpx-2B2B2B?style=flat-square)
-![theHarvester](https://img.shields.io/badge/theHarvester-2B2B2B?style=flat-square)
-![Recon-ng](https://img.shields.io/badge/Recon--ng-2B2B2B?style=flat-square)
-![Shodan](https://img.shields.io/badge/Shodan-2B2B2B?style=flat-square)
-![Maltego](https://img.shields.io/badge/Maltego-2B2B2B?style=flat-square)
-
-**Web and App Testing**  
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-2B2B2B?style=flat-square&logo=burpsuite&logoColor=A8A8A8)
-![Caido](https://img.shields.io/badge/Caido-2B2B2B?style=flat-square)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-2B2B2B?style=flat-square&logo=owasp&logoColor=A8A8A8)
-![sqlmap](https://img.shields.io/badge/sqlmap-2B2B2B?style=flat-square)
-![Wfuzz](https://img.shields.io/badge/Wfuzz-2B2B2B?style=flat-square)
-![dirsearch](https://img.shields.io/badge/dirsearch-2B2B2B?style=flat-square)
-![Arjun](https://img.shields.io/badge/Arjun-2B2B2B?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-2B2B2B?style=flat-square&logo=postman&logoColor=A8A8A8)
-
-**Exploitation**  
-![Metasploit](https://img.shields.io/badge/Metasploit-2B2B2B?style=flat-square&logo=metasploit&logoColor=A8A8A8)
-![Exploit-DB](https://img.shields.io/badge/Exploit--DB-2B2B2B?style=flat-square)
-![Impacket](https://img.shields.io/badge/Impacket-2B2B2B?style=flat-square)
-![NetExec](https://img.shields.io/badge/NetExec-2B2B2B?style=flat-square)
-![Evil-WinRM](https://img.shields.io/badge/Evil--WinRM-2B2B2B?style=flat-square)
-![Hydra](https://img.shields.io/badge/Hydra-2B2B2B?style=flat-square)
-![BloodHound](https://img.shields.io/badge/BloodHound-2B2B2B?style=flat-square)
-![Responder](https://img.shields.io/badge/Responder-2B2B2B?style=flat-square)
-![Netcat](https://img.shields.io/badge/Netcat-2B2B2B?style=flat-square)
-
-**Passwords and Wireless**  
-![Hashcat](https://img.shields.io/badge/Hashcat-2B2B2B?style=flat-square)
-![John the Ripper](https://img.shields.io/badge/John%20the%20Ripper-2B2B2B?style=flat-square)
-![CeWL](https://img.shields.io/badge/CeWL-2B2B2B?style=flat-square)
-![hashid](https://img.shields.io/badge/hashid-2B2B2B?style=flat-square)
-![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-2B2B2B?style=flat-square)
-![Kismet](https://img.shields.io/badge/Kismet-2B2B2B?style=flat-square)
-![Bettercap](https://img.shields.io/badge/Bettercap-2B2B2B?style=flat-square)
-![Wifite](https://img.shields.io/badge/Wifite-2B2B2B?style=flat-square)
-
-**Reverse Engineering and Forensics**  
-![Ghidra](https://img.shields.io/badge/Ghidra-2B2B2B?style=flat-square)
-![IDA Free](https://img.shields.io/badge/IDA%20Free-2B2B2B?style=flat-square)
-![Binary Ninja](https://img.shields.io/badge/Binary%20Ninja-2B2B2B?style=flat-square)
-![radare2](https://img.shields.io/badge/radare2-2B2B2B?style=flat-square)
-![Cutter](https://img.shields.io/badge/Cutter-2B2B2B?style=flat-square)
-![x64dbg](https://img.shields.io/badge/x64dbg-2B2B2B?style=flat-square)
-![GDB](https://img.shields.io/badge/GDB-2B2B2B?style=flat-square&logo=gnu&logoColor=A8A8A8)
-![pwntools](https://img.shields.io/badge/pwntools-2B2B2B?style=flat-square)
-![Binwalk](https://img.shields.io/badge/Binwalk-2B2B2B?style=flat-square)
-![Volatility](https://img.shields.io/badge/Volatility-2B2B2B?style=flat-square)
-![Autopsy](https://img.shields.io/badge/Autopsy-2B2B2B?style=flat-square)
-![FTK Imager](https://img.shields.io/badge/FTK%20Imager-2B2B2B?style=flat-square)
-
-**Network and Blue Team**  
-![Wireshark](https://img.shields.io/badge/Wireshark-2B2B2B?style=flat-square&logo=wireshark&logoColor=A8A8A8)
-![tcpdump](https://img.shields.io/badge/tcpdump-2B2B2B?style=flat-square)
-![Snort](https://img.shields.io/badge/Snort-2B2B2B?style=flat-square)
-![Suricata](https://img.shields.io/badge/Suricata-2B2B2B?style=flat-square)
-![Zeek](https://img.shields.io/badge/Zeek-2B2B2B?style=flat-square)
-![Splunk](https://img.shields.io/badge/Splunk-2B2B2B?style=flat-square&logo=splunk&logoColor=A8A8A8)
-![Elastic](https://img.shields.io/badge/Elastic-2B2B2B?style=flat-square&logo=elastic&logoColor=A8A8A8)
-![Wazuh](https://img.shields.io/badge/Wazuh-2B2B2B?style=flat-square)
-![Security Onion](https://img.shields.io/badge/Security%20Onion-2B2B2B?style=flat-square)
-![pfSense](https://img.shields.io/badge/pfSense-2B2B2B?style=flat-square&logo=pfsense&logoColor=A8A8A8)
-![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-2B2B2B?style=flat-square&logo=cisco&logoColor=A8A8A8)
-![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-2B2B2B?style=flat-square&logo=cisco&logoColor=A8A8A8)
-
-**Platforms and Languages**  
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-2B2B2B?style=flat-square&logo=kalilinux&logoColor=A8A8A8)
-![Parrot OS](https://img.shields.io/badge/Parrot%20OS-2B2B2B?style=flat-square&logo=parrotsecurity&logoColor=A8A8A8)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-2B2B2B?style=flat-square&logo=ubuntu&logoColor=A8A8A8)
-![Docker](https://img.shields.io/badge/Docker-2B2B2B?style=flat-square&logo=docker&logoColor=A8A8A8)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-2B2B2B?style=flat-square&logo=virtualbox&logoColor=A8A8A8)
-![Proxmox](https://img.shields.io/badge/Proxmox-2B2B2B?style=flat-square&logo=proxmox&logoColor=A8A8A8)
-![Tor](https://img.shields.io/badge/Tor-2B2B2B?style=flat-square&logo=torproject&logoColor=A8A8A8)
-![Git](https://img.shields.io/badge/Git-2B2B2B?style=flat-square&logo=git&logoColor=A8A8A8)
-![Python](https://img.shields.io/badge/Python-2B2B2B?style=flat-square&logo=python&logoColor=A8A8A8)
-![Bash](https://img.shields.io/badge/Bash-2B2B2B?style=flat-square&logo=gnubash&logoColor=A8A8A8)
-![PowerShell](https://img.shields.io/badge/PowerShell-2B2B2B?style=flat-square)
+**Frontend**  
+![HTML](https://img.shields.io/badge/HTML-2B2B2B?style=flat-square&logo=html5&logoColor=A8A8A8)
+![CSS](https://img.shields.io/badge/CSS-2B2B2B?style=flat-square&logo=css3&logoColor=A8A8A8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2B2B2B?style=flat-square&logo=javascript&logoColor=A8A8A8)
+![TypeScript](https://img.shields.io/badge/TypeScript-2B2B2B?style=flat-square&logo=typescript&logoColor=A8A8A8)
+![React](https://img.shields.io/badge/React-2B2B2B?style=flat-square&logo=react&logoColor=A8A8A8)
+![Next.js](https://img.shields.io/badge/Next.js-2B2B2B?style=flat-square&logo=nextdotjs&logoColor=A8A8A8)
+![Tailwind](https://img.shields.io/badge/Tailwind-2B2B2B?style=flat-square&logo=tailwindcss&logoColor=A8A8A8)
+![Sass](https://img.shields.io/badge/Sass-2B2B2B?style=flat-square&logo=sass&logoColor=A8A8A8)
+![Vite](https://img.shields.io/badge/Vite-2B2B2B?style=flat-square&logo=vite&logoColor=A8A8A8)
+
+**UI and Design**  
+![Figma](https://img.shields.io/badge/Figma-2B2B2B?style=flat-square&logo=figma&logoColor=A8A8A8)
+![UI Design](https://img.shields.io/badge/UI%20Design-2B2B2B?style=flat-square)
+![Design Systems](https://img.shields.io/badge/Design%20Systems-2B2B2B?style=flat-square)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-2B2B2B?style=flat-square)
+![Accessibility](https://img.shields.io/badge/Accessibility-2B2B2B?style=flat-square)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-2B2B2B?style=flat-square&logo=framer&logoColor=A8A8A8)
+![Storybook](https://img.shields.io/badge/Storybook-2B2B2B?style=flat-square&logo=storybook&logoColor=A8A8A8)
+
+**Backend**  
+![Node.js](https://img.shields.io/badge/Node.js-2B2B2B?style=flat-square&logo=nodedotjs&logoColor=A8A8A8)
+![Express](https://img.shields.io/badge/Express-2B2B2B?style=flat-square&logo=express&logoColor=A8A8A8)
+![Python](https://img.shields.io/badge/Python-2B2B2B?style=flat-square&logo=python&logoColor=A8A8A8)
 ![Go](https://img.shields.io/badge/Go-2B2B2B?style=flat-square&logo=go&logoColor=A8A8A8)
 ![Rust](https://img.shields.io/badge/Rust-2B2B2B?style=flat-square&logo=rust&logoColor=A8A8A8)
-![C](https://img.shields.io/badge/C-2B2B2B?style=flat-square&logo=c&logoColor=A8A8A8)
-![Assembly](https://img.shields.io/badge/Assembly-2B2B2B?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-2B2B2B?style=flat-square&logo=sqlite&logoColor=A8A8A8)
+![REST API](https://img.shields.io/badge/REST%20API-2B2B2B?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-2B2B2B?style=flat-square&logo=graphql&logoColor=A8A8A8)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-2B2B2B?style=flat-square&logo=socketdotio&logoColor=A8A8A8)
 
-**Bots and UI**  
+**Databases**  
+![SQL](https://img.shields.io/badge/SQL-2B2B2B?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2B2B2B?style=flat-square&logo=postgresql&logoColor=A8A8A8)
+![MySQL](https://img.shields.io/badge/MySQL-2B2B2B?style=flat-square&logo=mysql&logoColor=A8A8A8)
+![SQLite](https://img.shields.io/badge/SQLite-2B2B2B?style=flat-square&logo=sqlite&logoColor=A8A8A8)
+![MongoDB](https://img.shields.io/badge/MongoDB-2B2B2B?style=flat-square&logo=mongodb&logoColor=A8A8A8)
+![Redis](https://img.shields.io/badge/Redis-2B2B2B?style=flat-square&logo=redis&logoColor=A8A8A8)
+![Prisma](https://img.shields.io/badge/Prisma-2B2B2B?style=flat-square&logo=prisma&logoColor=A8A8A8)
+![Supabase](https://img.shields.io/badge/Supabase-2B2B2B?style=flat-square&logo=supabase&logoColor=A8A8A8)
+
+**DevOps and Tools**  
+![Git](https://img.shields.io/badge/Git-2B2B2B?style=flat-square&logo=git&logoColor=A8A8A8)
+![GitHub](https://img.shields.io/badge/GitHub-2B2B2B?style=flat-square&logo=github&logoColor=A8A8A8)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2B2B2B?style=flat-square&logo=githubactions&logoColor=A8A8A8)
+![Docker](https://img.shields.io/badge/Docker-2B2B2B?style=flat-square&logo=docker&logoColor=A8A8A8)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-2B2B2B?style=flat-square&logo=ubuntu&logoColor=A8A8A8)
+![Nginx](https://img.shields.io/badge/Nginx-2B2B2B?style=flat-square&logo=nginx&logoColor=A8A8A8)
+![Vercel](https://img.shields.io/badge/Vercel-2B2B2B?style=flat-square&logo=vercel&logoColor=A8A8A8)
+![Postman](https://img.shields.io/badge/Postman-2B2B2B?style=flat-square&logo=postman&logoColor=A8A8A8)
+
+**Bots and Automation**  
 ![Discord Bots](https://img.shields.io/badge/Discord%20Bots-2B2B2B?style=flat-square&logo=discord&logoColor=A8A8A8)
 ![Discord API](https://img.shields.io/badge/Discord%20API-2B2B2B?style=flat-square&logo=discord&logoColor=A8A8A8)
 ![discord.js](https://img.shields.io/badge/discord.js-2B2B2B?style=flat-square&logo=discord&logoColor=A8A8A8)
 ![discord.py](https://img.shields.io/badge/discord.py-2B2B2B?style=flat-square&logo=python&logoColor=A8A8A8)
-![Node.js](https://img.shields.io/badge/Node.js-2B2B2B?style=flat-square&logo=nodedotjs&logoColor=A8A8A8)
-![React](https://img.shields.io/badge/React-2B2B2B?style=flat-square&logo=react&logoColor=A8A8A8)
-![HTML](https://img.shields.io/badge/HTML-2B2B2B?style=flat-square&logo=html5&logoColor=A8A8A8)
-![CSS](https://img.shields.io/badge/CSS-2B2B2B?style=flat-square&logo=css3&logoColor=A8A8A8)
-![Tailwind](https://img.shields.io/badge/Tailwind-2B2B2B?style=flat-square&logo=tailwindcss&logoColor=A8A8A8)
-![UI Design](https://img.shields.io/badge/UI%20Design-2B2B2B?style=flat-square&logo=figma&logoColor=A8A8A8)
+![Bash](https://img.shields.io/badge/Bash-2B2B2B?style=flat-square&logo=gnubash&logoColor=A8A8A8)
 
 **Training Grounds**  
 ![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-2B2B2B?style=flat-square&logo=hackthebox&logoColor=A8A8A8)
@@ -140,4 +70,3 @@ I'm also a **Discord bot developer** and **UI specialist**.
 ![PortSwigger Academy](https://img.shields.io/badge/PortSwigger%20Academy-2B2B2B?style=flat-square&logo=burpsuite&logoColor=A8A8A8)
 ![picoCTF](https://img.shields.io/badge/picoCTF-2B2B2B?style=flat-square)
 ![OverTheWire](https://img.shields.io/badge/OverTheWire-2B2B2B?style=flat-square)
-
